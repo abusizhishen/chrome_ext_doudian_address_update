@@ -1,0 +1,34 @@
+# 自动检测文本文件
+* text=auto
+
+# 明确指定这些文件类型使用 LF
+*.js text eol=lf
+*.jsx text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.xml text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.scss text eol=lf
+*.less text eol=lf
+*.txt text eol=lf
+
+# 二进制文件应该不被转换
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.gz binary
+*.tar binary
+*.exe binary
+
+# 对于 package.json 和 package-lock.json 特别处理
+package.json text eol=lf
+package-lock.json text eol=lf
